@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Omarchy">
+  <rect width="32" height="32" fill="#07080c"/>
+  <rect x="2" y="2" width="13" height="8" rx="1" fill="#2ee6c7"/>
+  <rect x="17" y="2" width="13" height="8" rx="1" fill="#7f9cf5"/>
+  <rect x="2" y="12" width="8" height="18" rx="1" fill="#8b7cf6"/>
+  <rect x="12" y="12" width="18" height="8" rx="1" fill="#c4784a"/>
+  <rect x="12" y="22" width="18" height="8" rx="1" fill="#5eead4"/>
+</svg>
