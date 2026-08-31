@@ -1,6 +1,6 @@
 (function () {
   const toggle = document.getElementById("nav-toggle");
-  const nav = document.getElementById("site-nav");
+  const nav = document.getElementById("nav");
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
       const open = !nav.classList.contains("open");
@@ -8,10 +8,9 @@
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
-
   document.querySelectorAll(".video").forEach(function (wrap) {
     const id = wrap.getAttribute("data-video");
-    const btn = wrap.querySelector(".video-facade");
+    const btn = wrap.querySelector(".facade");
     if (!id || !btn) return;
     btn.addEventListener("click", function () {
       const iframe = document.createElement("iframe");
@@ -19,7 +18,8 @@
       iframe.title = btn.getAttribute("aria-label") || "Omarchy video";
       iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
       iframe.allowFullscreen = true;
-      wrap.replaceChildren(iframe);
+      iframe.style.cssText = "width:100%;aspect-ratio:16/9;border:0;";
+      wrap.querySelector(".facade").replaceWith(iframe);
     });
   });
 })();
